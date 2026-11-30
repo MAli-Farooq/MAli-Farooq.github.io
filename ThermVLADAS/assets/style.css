@@ -89,7 +89,9 @@ h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); font-weight: 800; margin: .1em 0 .3e
   background: linear-gradient(90deg, #ffe08a, #fab219 35%, #d95926 70%, #b0306a); -webkit-background-clip: text; background-clip: text; color: transparent; }
 :root[data-theme="light"] h1 { background: linear-gradient(90deg, #b86e00, #c2491a 55%, #8a1f52); -webkit-background-clip: text; background-clip: text; }
 .h1-sub { display: block; font-size: clamp(1.1rem, 2.4vw, 1.55rem); font-weight: 600; color: var(--text); -webkit-text-fill-color: var(--text); margin-top: .35em; letter-spacing: -0.01em; }
-.authors { color: var(--text-2); }
+.authors { color: var(--text-2); margin-bottom: .4em; }
+.venue-badge { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 4px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600; color: var(--text); background: color-mix(in srgb, var(--surface) 80%, transparent); border: 1px solid var(--line); }
+.venue-badge .dot { width: 8px; height: 8px; border-radius: 50%; background: #2f6fbf; box-shadow: 0 0 0 3px color-mix(in srgb, #2f6fbf 30%, transparent); }
 .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 40px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line);
   background: var(--surface); color: var(--text); font-weight: 600; font-size: .95rem; cursor: pointer; font-family: inherit; }

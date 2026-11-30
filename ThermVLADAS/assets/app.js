@@ -15,7 +15,7 @@
   const DS_NOTE = {
     lynred: "LYNRED unseen sequences: 311 frames (203 day, 108 night), 1,188 counting/presence questions, human-box counts for person and car.",
     c3i: "C3I (NUIG): 300 frames (day, evening, night; roadside and vehicle-mounted), 1,800 questions for person, car and pole. Unseen by every model.",
-    flir: "FLIR ADAS v2 test videos: 300 frames (night fog, night rain, day, dawn), 1,200 questions for person and car. The detector was trained on FLIR, on other videos.",
+    flir: "FLIR ADAS v2 test videos: 300 frames (night fog, night rain, day, dawn), 1,200 questions for person and car. Unseen by the VLMs; the detector was trained on FLIR ADAS training images, so FLIR is in-domain for it.",
   };
   const SERIES = [
     { key: "base", label: "Zero-shot (16-bit)", color: "--s-base" },
@@ -321,7 +321,7 @@
     { id: "vlm", x: 250, y: 256, t: "QLoRA-adapted VLM", s: "4-bit base + LoRA r=8", info: "Gemma-3-4B, Qwen3-VL-4B, Qwen2.5-VL-7B, Llama-3.2-11B-Vision or Pixtral-12B, adapted to LWIR with one identical recipe on captions plus counting, presence and JSON questions." },
     { id: "fuse", x: 500, y: 40, t: "Box fusion", s: "class-normalized NMS", info: "Detector boxes and optional VLM grounding boxes are mapped to canonical classes and de-duplicated by class-wise IoU suppression (0.50). Fusion happens on output boxes, not inside a network." },
     { id: "route", x: 500, y: 256, t: "Question router", s: "deterministic", info: "Counting, presence and JSON questions about a detected class are answered from the detections. Everything else, including classes the detector did not find, goes to the adapted VLM." },
-    { id: "ans", x: 790, y: 148, t: "Grounded answer", s: "numbers match the boxes", info: "Numbers shown to the user always equal the boxes on screen; the VLM adds description and reasoning. Evaluated on 4,188 human-annotated questions across three datasets." },
+    { id: "ans", x: 790, y: 148, t: "Grounded answer", s: "numbers match the boxes", info: "Counts answered from detections equal the boxes on screen; the VLM answers the rest (fallback) and adds description and reasoning. Evaluated on 4,188 human-annotated questions across three datasets." },
   ];
   const EDGES = [["frame", "det"], ["frame", "vlm"], ["det", "fuse"], ["vlm", "fuse", "grounding (optional)"], ["fuse", "route", "detections"], ["vlm", "route", "fallback answers"], ["route", "ans"]];
   function renderPipeline() {

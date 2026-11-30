@@ -165,7 +165,7 @@ window.TVLM_DATA = {
      },
      "dual": {
       "top1": 60.5,
-      "count": 32.1,
+      "count": 32.2,
       "presence": 88.9,
       "mae": 1.77
      }
