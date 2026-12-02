@@ -1,4 +1,25 @@
 <!-- ==================================================================================================== -->
+<!-- THERMVLADAS -->
+<!-- ==================================================================================================== -->
+<p><strong style="color: #FF6600; font-style: italic; font-size: 1.2em;">ThermVLADAS: Grounded Vision-Language Understanding for LWIR Driving Scenes</strong></p>
+
+<img src="/static/assets/img/ThermVLADAS.gif" alt="ThermVLADAS Demo" width="600"/>
+
+<p>In this project, we adapt vision-language models (VLMs) to long-wave infrared (LWIR) thermal driving scenes, enabling natural-language road reasoning in low light, headlight glare, and fog—conditions where standard RGB cameras fail. Using a unified 4-bit QLoRA recipe, we adapt various state-of-the-art VLM backbones (Gemma-3-4B, Qwen3-VL-4B, Qwen2.5-VL-7B, Llama-3.2-11B-Vision, and Pixtral-12B) to thermal imagery, reducing GPU memory footprints by 1.8–2.9× compared with 16-bit inference.<p>
+
+<p>To mitigate hallucination and improve precision, we integrate the adapted VLMs with a lightweight thermal YOLOv8n detector in a detector-grounded hybrid architecture: object counting and presence queries are resolved directly via detector outputs, while the VLM handles open-ended scene reasoning and ambiguous cases. Evaluated on unseen LYNRED driving sequences alongside the C3I and FLIR ADAS v2 benchmarks, our hybrid framework achieves 61.3% Top-1 accuracy on the held-out LYNRED test set, outperforming both the strongest standalone adapted VLM (55.6%) and the detector alone (50.9%).<p>
+
+<p>Finally, we deploy the complete pipeline in Thermal VLM Studio, an interactive platform offering grounded thermal scene analysis, object-level visual evidence, and relative thermal-intensity diagnostics. This work demonstrates how parameter-efficient VLM adaptation paired with explicit object grounding advances driver situational awareness, robotics, and low-visibility perception systems.<p>
+
+*   [[Project Website](https://mali-farooq.github.io/ThermVLADAS/)]
+*   [[GitHub Repository](https://github.com/MAli-Farooq/ThermVLADAS)]
+*   [[ThermVLADAS Models](https://huggingface.co/collections/MAli-Farooq/thermvladas-6aec6f17c6db9fcb656cb555)]
+
+<br>
+<br>
+
+
+<!-- ==================================================================================================== -->
 <!-- NEUROEDGE VISION -->
 <!-- ==================================================================================================== -->
 <p><strong style="color: #FF6600; font-style: italic; font-size: 1.2em;">NeuroEdge Vision: Real-Time Neuromorphic Perception for Edge AI on Raspberry Pi 5 using Event-Based Cameras</strong></p>
