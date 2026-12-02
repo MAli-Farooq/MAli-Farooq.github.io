@@ -3,7 +3,6 @@
 <!-- ==================================================================================================== -->
 <p><strong style="color: #FF6600; font-style: italic; font-size: 1.2em;">ThermVLADAS: Grounded Vision-Language Understanding for LWIR Driving Scenes</strong></p>
 
-<img src="/static/assets/img/ThermVLADAS.gif" alt="ThermVLADAS Demo" width="600"/>
 <img src="/static/assets/img/ThermVLADAS-inference.gif" alt="ThermVLADAS inference replay: detector-grounded answers with Qwen3-VL-4B fallback on thermal test frames" width="600"/>
 
 <p>In this project, we adapt vision-language models (VLMs) to long-wave infrared (LWIR) thermal driving scenes, enabling natural-language road reasoning in low light, headlight glare, and fog—conditions where standard RGB cameras fail. Using a unified 4-bit QLoRA recipe, we adapt various state-of-the-art VLM backbones (Gemma-3-4B, Qwen3-VL-4B, Qwen2.5-VL-7B, Llama-3.2-11B-Vision, and Pixtral-12B) to thermal imagery, reducing GPU memory footprints by 1.8–2.9× compared with 16-bit inference.<p>
