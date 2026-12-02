@@ -14,7 +14,7 @@
 
 *   [[Project Website](https://mali-farooq.github.io/ThermVLADAS/)]
 *   [[GitHub Repository](https://github.com/MAli-Farooq/ThermVLADAS)]
-*   [[ThermVLADAS Models](https://huggingface.co/collections/MAli-Farooq/thermvladas-6aec6f17c6db9fcb656cb555)]
+%*   [[ThermVLADAS Models](https://huggingface.co/collections/MAli-Farooq/thermvladas-6aec6f17c6db9fcb656cb555)]
 
 <br>
 <br>
