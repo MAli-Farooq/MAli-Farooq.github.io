@@ -13,8 +13,6 @@
 <p>Finally, we deploy the complete pipeline in Thermal VLM Studio, an interactive platform offering grounded thermal scene analysis, object-level visual evidence, and relative thermal-intensity diagnostics. This work demonstrates how parameter-efficient VLM adaptation paired with explicit object grounding advances driver situational awareness, robotics, and low-visibility perception systems.<p>
 
 *   [[Project Website](https://mali-farooq.github.io/ThermVLADAS/)]
-*   [[GitHub Repository](https://github.com/MAli-Farooq/ThermVLADAS)]
-%*   [[ThermVLADAS Models](https://huggingface.co/collections/MAli-Farooq/thermvladas-6aec6f17c6db9fcb656cb555)]
 
 <br>
 <br>
